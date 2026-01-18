@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novel Verse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap CSS -->
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.2/css/bootstrap.min.css'>
+    <!-- Font Awesome CSS -->
+    <link rel='stylesheet' href='https://use.fontawesome.com/releases/v5.3.1/css/all.css'>
+</head>
+<body>
+    <section>
+        <nav>
+            <div class="logo">
+                <span>NOVEL VERSE</span>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><span id="userDisplay"></span></li>
+            </ul>
+           
+        </nav>
+        <div class="main" id="home">
+            <div class="main_tag"><br><br><br><br><br>
+                <img src="image/logo (2).png">
+                <h1>Unveil the Secrets Hidden Within the Pages of <br><span> NOVEL VERSE!!</span></h1>
+                <h4>Your Gateway to Literary Adventure</h4>
+                <a href="login.html" class="btn btn-success btn-lg custom-btn">Start Reading</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <!--About-->
+        <div class="about" id="about">
+            <div class="about_image">
+                <img src="image/about.png">
+            </div>
+            <div class="about_tag">
+                <h1 style="color: maroon;">About Us</h1>
+                <p>
+                    Welcome to Novel Verse, where words weave worlds and stories shape souls.
+                    At Novel Verse, we're passionate about fostering a community of avid readers and writers alike.
+                    Our mission is to provide a haven for literary exploration, where readers can immerse themselves in captivating tales
+                    and authors can find inspiration and support. Whether you're a seasoned bibliophile or just starting your literary journey,
+                    Novel Verse is your go-to destination for discovering new voices, engaging in thought-provoking discussions, and embracing the magic of storytelling.
+                    Join us as we embark on an adventure through the boundless realms of imagination.
+                    Together, let's explore the endless possibilities of the written word.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!--Contact us-->
+    <section>
+        <div class="contact" id="contact">
+            <h2>
+                <span>CONTACT</span>
+                <span>US</span>
+            </h2><br>
+
+            <div class="contact_box">
+                <div class="contact_card">
+                    <img src="image/icons8-phone-100.png">
+                    <div class="contact_info">
+                        <h3>Contact Us</h3>
+                        <p>
+                            7702452675 <br>
+                            6304823574
+                        </p>
+                    </div>
+                </div>
+                <div class="contact_card">
+                    <img src="image/icons8-email-100.png">
+                    <div class="contact_info">
+                        <h3>Email</h3>
+                        <p>
+                            meharunnisashaik2312@gmail.com <br>
+                            gayathriputluri@gmail.com
+                        </p>
+                    </div>
+                </div>
+                <div class="contact_card">
+                    <img width="100" height="100" src="https://img.icons8.com/clouds/100/map-marker.png" alt="map-marker"/>
+                    <div class="contact_info">
+                        <h3>Address</h3>
+                        <p>LBRCE <br> Mylavaram</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <center>
+        <div class="footer-content">
+            <h2>Novel Verse</h2>
+            <p>Explore the universe within the lines.</p>
+            <h3 style="color: maroon;">Developed by</h3>
+            <p>SK.Meharunnisa <br>P.Gayathri <br>G.Vishnupriya <br>B.Abhisreshta</p>
+
+        </div>
+    </center>
+    </footer>
+
+    <!-- jQuery -->
+    <script src='https://code.jquery.com/jquery-3.3.1.slim.min.js'></script>
+    <script>
+        // Function to update the navigation bar after successful login
+        function updateNavbarAfterLogin(userName) {
+            // Hide the login button and show the user's name
+            $('#loginLink').hide();
+            $('#userDisplay').text('Welcome, ' + userName);
+        }
+        function showLogoutMessage() {
+            alert("The user has successfully logged out.");
+        }
+        // Check if the logout message is available and display it
+        showLogoutMessage();
+        
+    </script>
+</body>
+</html>

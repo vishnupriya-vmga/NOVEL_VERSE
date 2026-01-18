@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+    
+<center><h1 style="color: maroon;">FANTASY NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/51/d1/c5/51d1c51a7e42fc096eb26a572bf49b0e.jpg" alt="Just Steve Cover">
+        </div>
+        <div class="card-content">
+          <h2>A Study In  Drowning</h2>
+          <p style="color: black;">by Ava Reid</p>
+          <p class="description">Effy has a passion for literature but is stuck studying architecture. But when Effy takes on a new project she finds herself in mortal and magical danger. Effy believes in magic, but how much of it is real?</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/07/23/bf/0723bf7072f51b10d052eb2bc609931f.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Dream Runners</h2>
+          <p>by Shveta Thakrar</p>
+          <p class="description">Seven years ago, Tanvi disappeared into Nagalok, becoming a dream runner among emotionless, memory-less children who collect human dreams for the immortal naga court's entertainment.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/0a/28/5f/0a285f37c72211f8510c358fbfeadde1.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>FlowerHeart</h2>
+          <p>by Catherine Bakewell</p>
+          <p class="description">A gentle love story and a fantasy that faces the dark voices of anxiety and depression with mettle. Sixteen-year-old Clara Lucas makes an unbearable bargain to control her wild magic so she can save Papa from her accidental curse.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page25.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/19/7e/9e/197e9ef688e519e6349c8bb5c4495b25.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Sofi And The Bone Song</h2>
+          <p> by Adrienne Tooley </p>
+          <p class="description">In this captivating fantasy with a "sweet sapphic romance," a young musician aims to expose her magical rival's illegal activities, only to uncover a deception far more intricate than expected.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page27.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/d6/ec/af/d6ecaf74264ef281cc47b21fcd9f0d8f.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Creeping Beauty</h2>
+          <p> by Andrea Portes</p>
+          <p class="description">This retelling blends Heartless's darkness with Cruel Beauty's empowerment, introducing a sleeping beauty who awakens on her own terms, defying expectations across multiple genres.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page29.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>>
+        </div>
+    </div>
+    <div class="card" id="card6">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/92/4e/1e/924e1e29cb9ec7b23dc2c26d415ed990.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Girl Who Fell Beneath the Sea</h2>
+          <p> by Axie Oh </p>
+          <p class="description">"The Girl Who Fell Beneath The Sea,"inspired by Korean myths,Mina's land sacrifices a girl yearly to the Sea God,seeking his true bride to calm the storms ravaging their realm.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card7">
+        <div class="card-image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-st7qCyFOI2tcWHlZNtOOIxz2mZzJhW8OYw&s" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Among the Beasts & Briars </h2>
+          <p> by Ashley Poston</p>
+          <p class="description">In this dark fairy tale filled with magic and monsters, Cerys, a humble gardener's daughter, ventures into the cursed Wildwood to rescue her kingdom, defying her destiny in Village-in-the-Valley.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card8">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/7f/44/a9/7f44a91192a4959ceb2454c65126b082.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Fascinators</h2>
+          <p> by Andrew Eliopulos </p>
+          <p class="description">In this YA novel reminiscent of Rainbow Rowell and Maggie Stiefvater, Sam finds solace in his friends and their school's magic club as they navigate a small town where magic is taboo, aiming for graduation together.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card9">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/01/be/be/01bebecf0cfa7ce59897a6aaf5552e82.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>House of Salt and Sorrows</h2>
+          <p> by Erin A. Craig </p>
+          <p class="description">18-year-old Annaleigh Thaumas and her 12 sisters navigate tragedy. The Thaumas family resides in the imposing Highmoor Manor by the sea, and one by one, Annaleigh's sisters die</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

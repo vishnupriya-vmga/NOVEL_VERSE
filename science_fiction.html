@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+    
+<center><h1 style="color: maroon;">SCIENCE FICTION NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/a8/74/50/a874501a6070560b5ceb6798c5cf6401.jpg" alt="Just Steve Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Last Murder at the End of The World</h2>
+          <p>by Stuart Turton</p>
+          <p class="description">This story is set in a post apocalyptic world where villagers are living on an island where they cannot leave due to a fog that has killed the rest of the planet.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page7.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/34/d2/e8/34d2e8d2ab1a34f15dccfe83d1f87a51.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Day Tripper</h2>
+          <p>by James Goodhand</p>
+          <p class="description">In a refreshing twist on time travel, Alex Dean, a young man with a promising future and the love of his life, faces a traumatic beating by an old foe. Thrown into the Thames, his fate hangs in the balance.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page9.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1706539481i/181350358.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>When I'm Her</h2>
+          <p>by Sarah Zachrich Jeng </p>
+          <p class="description">A young woman's life takes a dramatic turn when she swaps bodies with her sworn enemy. Mary and Elizabeth, once inseparable despite their differences, face a crisis when Elizabeth's mistake leaves Mary to shoulder the blame.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page11.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/41PoKpB5w0L.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The World That Was</h2>
+          <p> by Jay Pelchen </p>
+          <p class="description">A shattered world, scarred by a cataclysmic solar flare, plunged civilization into darkness and chaos. Yet, amidst the ruins, the flicker of hope emerges as humanity strives to rebuild and adapt.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1700130047i/197796058.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Greatest Hits</h2>
+          <p> by Harlan EllisomS</p>
+          <p class="description">A compilation album featuring the best-loved tracks from an artist or band, showcasing their most iconic songs and chart-topping hits, offering a snapshot of their musical journey and timeless appeal.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>>
+        </div>
+    </div>
+    <div class="card" id="card6">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/0c/42/a3/0c42a3a53e585d77740d50f3f9aa1c95.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Martian</h2>
+          <p> by Andy Weir </p>
+          <p class="description">The story follows an American astronaut, Mark Watney, as he becomes stranded alone on Mars in 2035 and must improvise in order to survive</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card7">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/9e/df/8f/9edf8ff8dd15a8cd70f05872fd548571.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Stranger in a Stranger Land </h2>
+          <p> by Robert A. Heinlein </p>
+          <p class="description">Valentine Michael Smith, the sole survivor of the first Mars expedition, raised by Martians, returns to Earth at 25 with the second expedition, only to find a planet scarred by a third world war.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card8">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/37/67/91/376791bfd99d8bd8af3a8dc93be50e0c.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Neuromancer</h2>
+          <p> by William Gibson </p>
+          <p class="description">A group of mercenary criminals who secretly work for an artificial intelligence that's trying to break free. Cyberpunk is a genre that focuses on future societies where technology has advanced, but crime and corruption have as well.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card9">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/236x/a4/87/9b/a4879b698b52e1f20b052c8776102a94.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Flowers of Algernon</h2>
+          <p> by Daniel Keyes </p>
+          <p class="description">Charlie Gordon's remarkable evolution from mental disability to temporary brilliance, prompting reflection on intelligence's complexities and its effects on humanity's quest for fulfillment and understanding.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

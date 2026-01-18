@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.search-bar {
+            text-align: right; /* Align to the right */
+            margin-top: 20px;
+            margin-right: 20px; /* Add right margin */
+        }
+        input[type="text"] {
+            width: 300px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+</style>
+</head>
+<body>
+<nav>
+  <div class="search-bar">
+    <input type="text" id="searchInput" onkeyup="searchBooks()" placeholder="Search for books...">
+</div>
+</nav>
+<center><h1 style="color: maroon;">ROMANCE NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="image/img-1.jpg" alt="Just Steve Cover">
+        </div>
+        <div class="card-content">
+          <h2>2 SATES</h2>
+          <p style="color: black;">by Chetan Bhagath</p>
+          <p class="description">Tale of love transcending cultural barriers in India, where Krish and Ananya navigate the complexities of an intercultural relationship.</p>
+          <div class="card-buttons">
+            <button type="button" onclick="window.location.href='page.jsp'">Read</button>
+            <a href="2-states.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="image/img-2.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Half Girlfriend</h2>
+          <p>by Chetan Bhagath</p>
+          <p class="description">Poignant tale of unrequited love between Madhav and Riya, set against the backdrop of contemporary India.</p>
+          <div class="card-buttons">
+            <button type="button" onclick="window.location.href='page3.jsp'">Read</button>
+            <a href="Halfgirlfriend.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="image/img-3.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Me Before You</h2>
+          <p>by Jojo Moyes</p>
+          <p class="description">Louisa Clark accepts the job of being a caretaker of Will Traynor, a rigid man who has paralysis. However, her life transforms as the two, gradually, form a bond and later fall in love.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page5.jsp'">Read</button>
+            <a href="Me-Before-You.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="image/img-4.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Fault in Our Stars</h2>
+          <p> by John Green </p>
+          <p class="description">A story of a 16-year-old girl who is diagnosed with cancer.She joins a support group where she meets Augustus</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="image/img-5.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>It Ends With Us</h2>
+          <p> by Colleen Hoover</p>
+          <p class="description">Lily a recent college graduate,begins anew after moving to a new town.She falls for Ryle,but her first love,Atlas,returns,testing her newfound relationship.Torn between past and present</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card6">
+        <div class="card-image">
+          <img src="image/img-6.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>It Starts With Us</h2>
+          <p> by Colleen Hoover </p>
+          <p class="description">Atlas and Lily attempt to rekindle the love they felt for each other as teenagers, but must deal with the repercussions their love may have now as adults</p>
+          <div class="card-buttons">
+            <button type="button" onclick="window.location.href='page.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card7">
+        <div class="card-image">
+          <img src="image/img-7.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Notebook</h2>
+          <p> by Nicholas Sparks</p>
+          <p class="description">In a tale spanning pre- and post-World War II, Noah and Allie share a fleeting summer romance. Hindered by societal barriers and economic struggles, their love faces insurmountable odds</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card8">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/a3/a8/e4/a3a8e4733f30b44c21a3e7ba3392f668.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Ever Summer After</h2>
+          <p> by John Green </p>
+          <p class="description">The story revolves around two childhood friends, Elara and Lennon, who reunite years later and embark on a journey of self-discovery and rekindled love. It explores themes of friendship, second chances  </p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card9">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/564x/af/15/aa/af15aa110347873614db22c95f0f7f18.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Tears Of Moon</h2>
+          <p> by Nora Roberts </p>
+          <p class="description">A talented songwriter, Shawn Gallagher spends his days lost in reverie and wonder, oblivious to the wiles of women and the ways of the world. He claims that he's content with his life, but his music tells a different story</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+</div>
+<script>
+  function searchBooks() {
+            var input, filter, cards, cardTitle, i;
+            input = document.getElementById('searchInput');
+            filter = input.value.toUpperCase();
+            cards = document.getElementsByClassName('card');
+
+            for (i = 0; i < cards.length; i++) {
+                cardTitle = cards[i].getElementsByTagName('h2')[0];
+                if (cardTitle.innerText.toUpperCase().indexOf(filter) > -1) {
+                    cards[i].style.display = '';
+                } else {
+                    cards[i].style.display = 'none';
+                }
+            }
+        }
+</script>
+</body>
+</html>

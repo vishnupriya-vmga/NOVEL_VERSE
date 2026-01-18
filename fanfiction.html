@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+    
+<center><h1 style="color: maroon;">FANFICTION NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7DRNCHpoTyoU0mWIB1I2r7RPmSFcGdCxbIdiFLVaY7Q&s" alt="2indian girls">
+        </div>
+        <div class="card-content">
+          <h2>The Entity Chronicles 2</h2>
+          <p style="color: black;">by Cooper Hill</p>
+          <p class="description">continues the thrilling sci-fi saga as humanity faces the repercussions of encountering extraterrestrial beings.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page31.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgy-L8m6op2D4hzC6Ed-qzRGopPZbenqVjZ9tuoY5EZw&s" alt="The world is murder">
+        </div>
+        <div class="card-content">
+          <h2>The Hunted</h2>
+          <p>by  Elmore Leonard </p>
+          <p class="description">A gripping thriller where a bank robber and a federal marshal become unlikely allies in a high-stakes game of cat and mouse.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page33.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1381220171i/3052930.jpg" alt="A Life for a life">
+        </div>
+        <div class="card-content">
+          <h2>One Step Away</h2>
+          <p>by Sherry Woods</p>
+          <p class="description">As single mother Grace confronts unexpected challenges, she finds support and love in the arms of firefighter Michael, leading to a journey of healing, second chances, and family bonds.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page35.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/81ZWV2KdQAL.AC_UF1000,1000_QL80.jpg" alt="The web of lies">
+        </div>
+        <div class="card-content">
+          <h2>Fifty Shades Darker</h2>
+          <p> by E.L.James</p>
+          <p class="description">As Ana delves deeper into Christian's complex past and confronts new obstacles,leading to a gripping and steamy sequel in the "Fifty Shades" trilogy.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/51YaTk6mISL.jpg" alt="The girl in the house">
+        </div>
+        <div class="card-content">
+          <h2>The Entity Chronicles 3</h2>
+          <p> by Cooper Hill </p>
+          <p class="description"> As Captain Jaxon and his crew race against time to save humanity from an impending catastrophe.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card6">
+        <div class="card-image">
+          <img src="https://img.wattpad.com/cover/242208521-352-k166087.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Wall Flower</h2>
+          <p> by Sally Louise </p>
+          <p class="description">When shy and overlooked Penelope meets the enigmatic Lord Ashton, sparks fly, leading to a whirlwind courtship filled with secrets, scandals, and unexpected passion.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card7">
+        <div class="card-image">
+          <img src="https://miblart.com/wp-content/uploads/2020/01/crime-and-mystery-cover-scaled-1.jpeg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Fortress Blood</h2>
+          <p> by L.D.Goffigan</p>
+          <p class="description">As the kingdom of Edelweiss faces threats from within and without, Princess Elara must navigate political machinations and dangerous enemies to secure her family's legacy and protect her people.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card8">
+        <div class="card-image">
+          <img src="https://i.pinimg.com/originals/01/f5/84/01f5841fdd67a026e4a7fa1bc823f59e.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>To Capture Her Heart</h2>
+          <p> by Rebecca Demarino </p>
+          <p class="description">When shipbuilder Thomas Shea rescues a mysterious woman, their unexpected bond leads to a journey of love, forgiveness, and redemption amidst the challenges of colonial life.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card9">
+        <div class="card-image">
+          <img src="https://imgix.bustle.com/uploads/image/2017/12/15/89c9f54c-0de4-4ebc-a638-255b83ad91bc-81mas-uvcwl.jpg?w=632&fit=crop&crop=faces&auto=format%2Ccompress&q=50&dpr=2" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>Act Like It</h2>
+          <p> by Lucy Parker </p>
+          <p class="description">When grumpy actor Richard and his co-star Lainie are forced to fake a relationship for publicity, sparks fly, leading to a witty and heartwarming romance filled with humor and unexpected twists.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

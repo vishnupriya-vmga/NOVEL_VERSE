@@ -1,0 +1,311 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Header */
+section {
+    width: 100%;
+    height: 100vh;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    left: 0;
+    position: absolute;
+}
+
+.logo img {
+    width: 50px;    
+    height: auto;
+    margin-right: 0px;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    left: 20px;
+    position: fixed;
+}
+
+body {
+    background: url('https://i.pinimg.com/564x/50/98/d0/5098d0d1343e3ad9d19de81423fe53dd.jpg');
+}
+
+section nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 0 10px maroon;
+    background: rgba(107, 23, 0, 0.918);
+    position: fixed;
+    left: 0;
+    z-index: 100;
+}
+
+section nav .logo img {
+    width: 100px;
+    cursor: pointer;
+    margin: 8px 0;
+}
+
+section nav ul {
+    list-style: none;
+    position: absolute;
+    right: 0;
+}
+
+section nav li {
+    display: inline-block;
+    padding: 0 10px;
+}
+
+section nav li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+section nav li a:hover {
+    color: #fff;
+}
+
+/* Main Section */
+section .main {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 15%;
+}
+
+section .main img {
+    display: block;
+    margin: 0 auto 20px; /* Center-align the image */
+    max-width: 100%; 
+    top: 50px;
+}
+
+section .main h1 {
+    position: relative;
+    font-size: 55px;
+    top: 5px;
+    left: 25px;
+    font-weight: bold;
+}
+
+section .main h4 {
+    position: relative;
+    font-size: 25px;
+    top: 20px;
+    left: 25px;
+    font-weight: bold;
+}
+
+section .main h1 span {
+    color: rgb(106, 55, 5);
+}
+
+section .main p {
+    width: 650px;
+    text-align: justify;
+    line-height: 22px;
+    position: relative;
+    top: 125px;
+    left: 25px;
+}
+
+.main_tag {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+.main_tag p {
+    margin-bottom: 200px;
+}
+
+.main_tag .custom-btn {
+    background: rgba(107, 23, 0, 0.918);
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+    top: 550px;
+    left: 25px;
+    position: absolute;
+    border-radius: 20px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Custom button hover color */
+section .custom-btn:hover {
+    background-color: rgba(107, 23, 0, 0.918); /* Change to your desired hover color */
+    border-color: #e64c3c; /* Change border hover color if needed */
+}
+
+section .main .main_img img {
+    width: 780px;
+    position: relative;
+    top: 90px;
+    left: 20px;
+}
+
+/* Modal styles */
+.modal {
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+}
+
+.modal-content {
+    max-width: 400px; /* Adjust modal width */
+    margin: 0 auto; /* Center modal horizontally */
+    background: url('https://i.pinimg.com/564x/50/98/d0/5098d0d1343e3ad9d19de81423fe53dd.jpg');
+    background-size: cover;
+    padding: 20px;
+}
+
+.modal-body .form-title {
+    margin-bottom: 20px; /* Add spacing below the form title */
+}
+.modal-body form {
+    margin-bottom: 20px; 
+    width: 100%;/* Add spacing below the form */
+}
+
+.modal-body table {
+    margin: 0 auto; /* Center the form horizontally */
+}
+
+/* Add space between username and password input boxes */
+.modal-body form input[type="password"] {
+    margin-top:   15px; /* Add margin to the top of the password input */
+}
+
+/* Adjust the layout of login and reset buttons */
+.modal-body form input[type="submit"],
+.modal-body form input[type="reset"] {
+    width: 45%; /* Adjust button width */
+    margin: 10px 5px 20px; /* Add margin between buttons */
+}
+
+.modal-body .d-flex.flex-column.text-center {
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+    margin-bottom: 20px; /* Add spacing below the button */
+}
+
+/* Contact Us Section */
+.contact {
+    width: 100%;
+    height: auto;
+    margin: 35px 0;
+    padding-top: 100px; /* Add extra padding to compensate for the navigation bar height */
+    scroll-margin-top: 100px;
+}
+
+.contact .contact_box {
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.contact .contact_box .contact_card {
+    text-align: center;
+    width: 310px;
+    height: auto;
+    box-shadow: 0 0 8px rgb(18, 23, 9);
+    padding: 15px 10px;
+}
+
+.contact .contact_box .contact_card img {
+    color: rgb(18, 23, 9);
+    font-size: 45px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.contact .contact_box .contact_card h3 {
+    margin-bottom: 10px;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.contact h2 span:first-child {
+    color: maroon; /* First part of the text "Contact" */
+}
+
+.contact h2 span:last-child {
+    color: black; /* Second part of the text "Us" */
+}
+
+/* About Section */
+.about {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 100px; /* Add extra padding to compensate for the navigation bar height */
+}
+
+.about .about_image img {
+    width: 450px;
+    height: 450px;
+}
+
+.about .about_tag h1 {
+    font-size: 50px;
+    position: relative;
+    bottom: 3px;
+}
+
+.about .about_tag p {
+    line-height: 30px;
+    width: 750px;
+    top: auto;
+    text-align: justify;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+
+footer {
+    background-color: rgb(58, 21, 7);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+
+.footer-content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 10px 20px;
+}
+
+.footer-content h2 {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 40px;
+    color: maroon;
+}
+.footer-content p{
+    font-size: 20px;
+    color: black;
+}
+

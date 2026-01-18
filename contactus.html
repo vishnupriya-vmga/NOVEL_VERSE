@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+body{
+background-image:url("https://i.pinimg.com/736x/b9/05/f9/b905f9d14047e0d57d9744b53bf1d967.jpg");
+background-repeat:no-repeat;
+background-size:cover;
+color:BLACK;
+}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; /* Set your desired background color */
+            color: black; /* Set your desired text color */
+        }
+        header {
+            display: flex;
+	    align-items:center;
+	    justify-content:center;
+	    margin: 20px;
+            padding: 10px;
+            background-color:BLACK; /* Set your desired header background color */
+	    color:white;
+      }
+        header img {
+            max-width: 50px;
+            max-height: 50px;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color:#fff; /* Set your desired form background color */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle box shadow */
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            border: 1px solid #ccc; /* Set your desired input border color */
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .line-box {
+            border-top: 2px solid #ccc;
+            margin: 40px 0;
+            padding-top: 10px;
+        }
+        .contact-info {
+            margin-top: 20px;
+	    text-align:center;
+	    justify-content:center;
+            background-color: #42002E; /* Set your desired contact info background color */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle box shadow */
+	    color:white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+         <h1>Contact Us</h1>
+	
+    </header>
+
+    <form action="file:///D:/22761A05A3/process_form.php" method="post">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required="">
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" required="">
+
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" rows="4" required=""></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="line-box"></div>
+
+    <div class="contact-info">
+        <h1>Contact Information</h1>
+        <h2>Email  : ticketsbooking@gmail.com</h2>
+        <h2>Phone  : 888-33-22-777</h2>
+        <!-- Add any additional contact information as needed -->
+    </div>
+
+
+
+</body></html>

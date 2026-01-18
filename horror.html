@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+    
+<center><h1 style="color: maroon;">HORROR NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="https://images2.penguinrandomhouse.com/cover/9789888341153" alt="2indian girls">
+        </div>
+        <div class="card-content">
+          <h2>The Caterville Ghost</h2>
+          <p style="color: black;">by Oscar Wilde</p>
+          <p class="description">As the ghost Sir Simon attempts to scare the new residents, the bold and irreverent actions of the Otis family lead to unexpected twists and turns.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page19.jsp'">Read</button>
+            <a href="" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="https://cdn.kobo.com/book-images/Images/6664ad32-83cf-491c-862c-08757f430bc5/300/300/False/image.jpg" alt="The world is murder">
+        </div>
+        <div class="card-content">
+          <h2>Ghost In The Dark Scilence</h2>
+          <p>by Anitha Krishan </p>
+          <p class="description">When strange occurrences plague the villagers, protagonist Maya delves into the dark secrets of the past, uncovering a sinister conspiracy that threatens her sanity and safety.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page21.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="https://dwcp78yw3i6ob.cloudfront.net/wp-content/uploads/2016/12/12163411/ExorcistCover-768x1127.jpg" alt="A Life for a life">
+        </div>
+        <div class="card-content">
+          <h2>The Exorcist</h2>
+          <p>by William Peter Blatty</p>
+          <p class="description"> Is a terrifying horror novel that delves into the battle between good and evil.When a young girl named Regan is possessed by a malevolent entity, Father Damien Karras.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page23.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="https://www.bookgeeks.in/wp-content/uploads/2021/11/That-Night-by-Nidhi-Upadhyay.jpg" alt="The web of lies">
+        </div>
+        <div class="card-content">
+          <h2>That Night</h2>
+          <p> by Nidhi Upadhyay </p>
+          <p class="description">
+            As protagonist Riya tries to piece together the events of that haunting night, she discovers shocking truths and hidden betrayals, leading to a thrilling climax that challenges her perceptions of reality and trust.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="https://www.appuworld.com/wp-content/uploads/2019/01/The-Wind-on-Haunted-Hill.jpg" alt="The girl in the house">
+        </div>
+        <div class="card-content">
+          <h2>The Wind on the Haunted Hill </h2>
+          <p> by Ruskin Bond </p>
+          <p class="description"> When young siblings stumble upon an abandoned mansion atop the haunted hill, they uncover chilling secrets and encounter spectral apparitions.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+        </div>
+      </div>
+  </div>
+  <div class="card" id="card6">
+      <div class="card-image">
+        <img src="https://m.media-amazon.com/images/I/81EU992zdwL.AC_UF1000,1000_QL80.jpg" alt="Another Book Cover">
+      </div>
+      <div class="card-content">
+        <h2>The Frankenstein</h2>
+        <p> by Mary Shelley </p>
+        <p class="description">Victor Frankenstein's ambitious pursuit of creating life, leading to the tragic consequences of playing god, responsibility, and the consequences of unchecked scientific progress.</p>
+        <div class="card-buttons">
+          <button type="button">Read</button>
+          <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+        </div>
+      </div>
+  </div>
+  <div class="card" id="card7">
+      <div class="card-image">
+        <img src="https://m.media-amazon.com/images/I/61Fa5+6AwsL.AC_UF1000,1000_QL80.jpg" alt="Another Book Cover">
+      </div>
+      <div class="card-content">
+        <h2> World War Z</h2>
+        <p> by Max Brooks </p>
+        <p class="description">An oral history of a global zombie apocalypse, chronicling the devastating effects on society and humanity's struggle for survival, blending social commentary with gripping storytelling.</p>
+        <div class="card-buttons">
+          <button type="button">Read</button>
+          <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+        </div>
+      </div>
+  </div>
+  <div class="card" id="card8">
+      <div class="card-image">
+        <img src="https://m.media-amazon.com/images/I/613UazqBGHL.AC_UF1000,1000_QL80_DpWeblab.jpg" alt="Another Book Cover">
+      </div>
+      <div class="card-content">
+        <h2>It</h2>
+        <p> by Stephen King </p>
+        <p class="description">A group of childhood friends who reunite to confront an ancient evil in their hometown, Pennywise the Dancing Clown, blending psychological terror with coming-of-age themes.</p>
+        <div class="card-buttons">
+          <button type="button">Read</button>
+          <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+        </div>
+      </div>
+  </div>
+  <div class="card" id="card9">
+      <div class="card-image">
+        <img src="https://rukminim2.flixcart.com/image/850/1000/xif0q/book/o/h/z/dracula-original-imagmfcbvggggz93.jpeg?q=90&crop=false" alt="Another Book Cover">
+      </div>
+      <div class="card-content">
+        <h2>The Dracula</h2>
+        <p> by Bram Stoker  </p>
+        <p class="description">Dracula's sinister quest for immortality and the group of characters who seek to thwart his dark intentions, embodying themes of fear, desire, and the battle between good and evil.</p>
+        <div class="card-buttons">
+          <button type="button">Read</button>
+          <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+        </div>
+      </div>
+  </div>
+</div>
+</body>
+</html>

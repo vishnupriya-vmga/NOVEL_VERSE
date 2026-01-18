@@ -1,0 +1,241 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Display Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url('https://i.pinimg.com/564x/fa/b6/7a/fab67a5f7c6eaf8927df258dd1566c02.jpg');
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Each row contains 3 pictures */
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        overflow: hidden;
+        height: 300px;
+        width: 400px;
+    }
+
+    .card-image {
+        flex: 1;
+        height: auto;
+        width: 500px;
+    }
+
+    .card-image img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex: 2;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card h2 {
+        margin: 5px;
+    }
+
+    .card p {
+        margin: 10px;
+        color: black;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 10px;
+    }
+
+    .tags span {
+        background: #e0e0e0;
+        border-radius: 3px;
+        padding: 2px 5px;
+        font-size: 0.8em;
+    }
+
+    .description {
+        margin: 10px;
+        font-size: 0.9em;
+    } 
+    .card-buttons {
+        display: flex;
+        gap: 10px;
+    }
+    .card button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 5px 10px; /* Reduced padding */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.8em; /* Reduced font size */
+    margin: 2px; /* Optional: Reduced margin */
+    cursor: pointer;
+    border-radius: 5px;
+    width: 70px;
+}
+.card button:hover {
+    background-color: maroon;
+}
+.btn--download{
+  background-color: maroon;
+  font-size: 15px;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+    
+<center><h1 style="color: maroon;">MYSTERY NOVELS</h1></center>
+<div class="grid-container">
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/51I+0jjCLIL.jpg" alt="2indian girls">
+        </div>
+        <div class="card-content">
+          <h2>2 Indian Girls</h2>
+          <p style="color: black;">by Kumar Kinshuk</p>
+          <p class="description">The journey of two young Indian women, Meera and Rashi, as they navigate life's challenges, dreams, and societal expectations in contemporary India.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <div class="card-image">
+          <img src="https://s3.amazonaws.com/media.thecrimson.com/photos/2018/06/10/113354_1331324.jpg" alt="The world is murder">
+        </div>
+        <div class="card-content">
+          <h2>The World Is Murder</h2>
+          <p>by  Anthony Horowitz </p>
+          <p class="description">Ex-detective Daniel Hawthorne teaming up with author Anthony Horowitz himself to solve a puzzling murder in London.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <!-- Add one more card here for the third picture -->
+    <div class="card" id="card3">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/61htw9e3LgL.AC_UF1000,1000_QL80.jpg" alt="A Life for a life">
+        </div>
+        <div class="card-content">
+          <h2>A Life For A Life</h2>
+          <p>by Lynda McDaniel</p>
+          <p class="description">A gripping psychological thriller where Sarah, haunted by her daughter's disappearance, confronts her past and a sinister conspiracy.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page13.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card4">
+        <div class="card-image">
+          <img src="https://rukminim2.flixcart.com/image/850/1000/xif0q/book/z/v/c/the-web-of-lies-original-imagvucunu8qn4qy.jpeg?q=90&crop=false" alt="The web of lies">
+        </div>
+        <div class="card-content">
+          <h2>The Web Of Lies</h2>
+          <p> by Sourabh Mukherjee </p>
+          <p class="description">As Inspector Arghya Banerjee delves deeper into the case, he uncovers a complex web of deceit, betrayal, and hidden motives, leading to a shocking revelation that challenges everything he thought he knew.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page15.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card5">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/61n7k4KEcnL.AC_UF1000,1000_QL80.jpg" alt="The girl in the house">
+        </div>
+        <div class="card-content">
+          <h2>The Girl In The House</h2>
+          <p> by Harshvardhan Rao </p>
+          <p class="description"> a haunting psychological thriller centered around a mysterious girl who appears in an abandoned house.</p>
+          <div class="card-buttons">
+            <button type="button"onclick="window.location.href='page17.jsp'">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>>
+        </div>
+    </div>
+    <div class="card" id="card6">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/51bOXXzKnUL.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Halls Of Ashcroft</h2>
+          <p> by Cora Mabry </p>
+          <p class="description">When a student mysteriously disappears, protagonist Emma embarks on a journey to unravel the dark secrets lurking within the walls of Ashcroft, leading to shocking revelations and spine-chilling encounters.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card7">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/71DW5Hrc41L.AC_UF1000,1000_QL80_DpWeblab.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Perfect Murder</h2>
+          <p> by Ruskin Bond</p>
+          <p class="description">When a wealthy man is found dead under suspicious circumstances, amateur detective Colonel Jamadar and his friend investigate, uncovering a web of secrets and motives in a charmingly atmospheric whodunit.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card8">
+        <div class="card-image">
+          <img src="https://m.media-amazon.com/images/I/619YpoIsWHL.AC_UF1000,1000_QL80.jpg" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The impossible Murder</h2>
+          <p> by Santosh Pathak </p>
+          <p class="description">a riveting mystery novel where Inspector Gowda is tasked with solving a seemingly unsolvable murder.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+    <div class="card" id="card9">
+        <div class="card-image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCybShhzKKFHIc-lLzYX0D7ZNjFcDSDdfwb0tCPkMjZg&s" alt="Another Book Cover">
+        </div>
+        <div class="card-content">
+          <h2>The Library Murders</h2>
+          <p> by Merryn Allingham  </p>
+          <p class="description">When a series of murders occur within the walls of a prestigious library, amateur sleuth Dandy Gilver must unravel the secrets hidden among the stacks to catch a cunning killer.</p>
+          <div class="card-buttons">
+            <button type="button">Read</button>
+            <a href="Story Book.pdf" download class="btn btn--download">Download</a>
+          </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
